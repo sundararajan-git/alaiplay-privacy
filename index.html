@@ -4,65 +4,115 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Privacy Policy - Alai Play</title>
-    <meta name="description" content="Privacy Policy for Alai Play - Offline Music & Video Player" />
+    <title>Privacy Policy - AlaiPlay</title>
+    <meta name="description" content="Privacy Policy for AlaiPlay: Music & Video Player" />
+    
+    <!-- Google Font: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <style>
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
-                Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f9fafb;
-            color: #111827;
-            line-height: 1.6;
+            background-color: #f8fafc;
+            color: #0f172a;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
         }
 
         .container {
-            max-width: 900px;
+            max-width: 860px;
             margin: auto;
-            padding: 24px;
+            padding: 48px 24px;
         }
 
         h1 {
-            font-size: 2rem;
-            margin-bottom: 10px;
+            font-size: 2.5rem;
+            margin-bottom: 8px;
+            font-weight: 800;
+            color: #0f172a;
+            letter-spacing: -0.02em;
         }
 
         h2 {
-            margin-top: 32px;
-            font-size: 1.25rem;
-            border-bottom: 1px solid #e5e7eb;
-            padding-bottom: 6px;
+            margin-top: 40px;
+            font-size: 1.45rem;
+            font-weight: 700;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 10px;
+            color: #1e293b;
+            letter-spacing: -0.01em;
+        }
+
+        h3 {
+            margin-top: 24px;
+            font-size: 1.18rem;
+            font-weight: 600;
+            color: #334155;
         }
 
         p,
         li {
-            font-size: 1rem;
+            font-size: 1.02rem;
+            color: #334155;
         }
 
         ul {
-            padding-left: 20px;
+            padding-left: 24px;
+            margin-top: 8px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            margin-bottom: 8px;
         }
 
         .updated {
-            color: #6b7280;
-            font-size: 0.9rem;
+            color: #64748b;
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 28px;
+        }
+
+        .callout {
+            background-color: #eff6ff;
+            border-left: 4px solid #3b82f6;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-size: 1rem;
+            color: #1e40af;
+            line-height: 1.6;
         }
 
         footer {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #e5e7eb;
-            font-size: 0.95rem;
+            margin-top: 54px;
+            padding-top: 28px;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.98rem;
+            color: #64748b;
         }
 
         a {
             color: #2563eb;
             text-decoration: none;
+            font-weight: 600;
         }
 
         a:hover {
             text-decoration: underline;
+        }
+
+        code {
+            background: #f1f5f9;
+            color: #0f172a;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.9em;
+            font-weight: 600;
         }
     </style>
 </head>
@@ -71,106 +121,90 @@
 
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: 06 February 2026</p>
+        <p class="updated">Last updated: 19 September 2026</p>
 
         <p>
-            Alai Play we respects your privacy. This Privacy Policy
-            explains how our mobile application <strong>Alai Play – Music & Video Player</strong>
-            handles user information.
+            AlaiPlay ("we", "our", or "us") respects your privacy. This Privacy Policy explains how our mobile
+            application <strong>AlaiPlay: Music & Video Player</strong> handles information when you use our app.
         </p>
 
         <h2>1. Information We Collect</h2>
         <p>
-            Alai Play does not collect personal information such as your name, email
-            address, phone number, or precise location.
-        </p>
-        <p>
-            The app functions primarily as an offline music and video player.
-        </p>
-
-        <h2>2. Device Storage Access</h2>
-        <p>
-            Alai Play requires access to device storage to:
+            AlaiPlay functions primarily as an offline local media player. <strong>We do not collect, harvest, store, or transmit any personal information</strong>, including:
         </p>
         <ul>
-            <li>Scan and display local audio and video files</li>
-            <li>Play media files stored on your device</li>
-            <li>Allow users to rename, organize, or overwrite media files</li>
+            <li>Your name, email address, phone number, or contact lists</li>
+            <li>Your physical location or GPS coordinates</li>
+            <li>Your audio, video, playlist, or personal media files</li>
         </ul>
-        <p>
-            All file actions are initiated by the user. We do not upload, copy, or
-            transmit your files to any external servers.
-        </p>
 
-        <h2>3. Online Features</h2>
+        <h2>2. Device Storage & Media Access Permissions</h2>
+        <p>
+            To discover and play local media stored on your device, AlaiPlay requests access to standard Android media storage permissions (such as <code>READ_MEDIA_AUDIO</code>, <code>READ_MEDIA_VIDEO</code>, or <code>READ_EXTERNAL_STORAGE</code>, depending on your Android version).
+        </p>
+        <p>These permissions are used strictly to:</p>
+        <ul>
+            <li>Scan, index, and display local audio and video files stored on your device</li>
+            <li>Play local media with album artwork and subtitle tracks</li>
+            <li>Allow users to organize, create playlists, rename, or delete local media files</li>
+        </ul>
+        <div class="callout">
+            <strong>Data Protection Guarantee:</strong> All file actions are performed strictly locally on your device. We do not upload, copy, or transmit your media files to any cloud or external servers.
+        </div>
+
+        <h2>3. Online Features & Network Usage</h2>
 
         <h3>Lyrics (LRC Files)</h3>
         <p>
-            Alai Play may fetch lyrics (LRC files) from online sources. These requests
-            are anonymous and do not include personal data.
+            AlaiPlay may search and fetch synchronized lyrics (.lrc files) from public online sources (such as LRCLIB). These requests contain only song metadata (title and artist). They are completely anonymous and contain no user identifiers or personal data.
         </p>
 
         <h3>Video Streaming (Future Feature)</h3>
         <p>
-            If video streaming features are enabled, content will be retrieved from
-            external sources. We do not collect personal user information during this
-            process.
+            If optional video streaming features are accessed, media streams will be loaded directly from source URLs provided by the user. No personal profiling or tracking is conducted during this process.
         </p>
 
-        <h2>4. Advertisements (Future)</h2>
+        <h2>4. Advertisements (Current & Future)</h2>
         <p>
-            Currently, Alai Play does not display advertisements.
+            Currently, AlaiPlay displays <strong>no advertisements</strong> and includes no third-party ad tracking SDKs.
         </p>
         <p>
-            In future versions, advertisements may be shown using third-party ad
-            services. These services may use anonymous identifiers such as Advertising
-            ID in accordance with Google Play policies.
+            In future updates, if advertisements are introduced to support development, they will be provided via certified third-party ad networks (such as Google AdMob) in strict compliance with Google Play Developer Program Policies.
         </p>
 
-        <h2>5. Subscriptions & Payments (Future)</h2>
+        <h2>5. In-App Purchases & Subscriptions (Future)</h2>
         <p>
-            All features are currently available for free.
-        </p>
-        <p>
-            If subscriptions are introduced, payments will be processed securely via
-            Google Play Billing. We do not store or process payment details directly.
+            All current features are available free of charge. If optional premium subscriptions or features are introduced in the future, all transactions will be securely handled through <strong>Google Play Billing</strong>. We will never collect, store, or process your payment card information directly.
         </p>
 
-        <h2>6. Data Sharing</h2>
+        <h2>6. Data Sharing with Third Parties</h2>
         <p>
-            We do not sell, trade, or share personal user data with third parties.
-            Any third-party services added in the future will comply with Google Play
-            data protection policies.
+            We do not sell, rent, trade, or share user data with third-party companies. Your data remains on your device.
         </p>
 
         <h2>7. Data Security</h2>
         <p>
-            We take reasonable measures to protect user data. Since Alai Play does not
-            store personal information on external servers, data exposure risks are
-            minimal.
+            We take appropriate technical precautions to keep the application safe. Because AlaiPlay does not store personal user data on external cloud databases, risks related to online data breaches are effectively eliminated.
         </p>
 
         <h2>8. Children’s Privacy</h2>
         <p>
-            Alai Play is not intended for children under the age of 13. We do not
-            knowingly collect personal data from children.
+            AlaiPlay does not knowingly collect personal data from children under the age of 13. The application is safe for general audiences and contains no age-restricted content.
         </p>
 
         <h2>9. Changes to This Privacy Policy</h2>
         <p>
-            This Privacy Policy may be updated from time to time. Any changes will be
-            posted on this page with an updated revision date.
+            We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date.
         </p>
 
         <h2>10. Contact Us</h2>
         <p>
-            If you have any questions or concerns about this Privacy Policy, please
-            contact us:
+            If you have any questions, feedback, or concerns regarding this Privacy Policy, please contact us:
         </p>
 
         <footer>
-            <p>Email: <a href="mailto:tamizh.dev.co@gmail.com">tamizh.dev.co@gmail.com</a></p>
-            <p>Developer: Tamizh Devs</p>
+            <p><strong>Email:</strong> <a href="mailto:tamizh.dev.co@gmail.com">tamizh.dev.co@gmail.com</a></p>
+            <p><strong>Developer:</strong> Tamizh Devs</p>
         </footer>
     </div>
 
